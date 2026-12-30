@@ -1,9 +1,9 @@
 numero = int(input("Digite um número: "))
 
-eh_primo = True
+eh_primo = numero > 1
 
 for i in range(2, numero):
-    if numero%1 == 0:
+    if numero%i == 0:
         eh_primo = False
 
 if eh_primo:
